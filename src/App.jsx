@@ -61,7 +61,7 @@ export default function App() {
   return <>
     <div className="announcement"><div className="shell announce-inner"><span><i className="live-dot"/> BASED IN HYDERABAD <b>·</b> MOVING ENQUIRIES ACROSS INDIA</span><a href={`tel:${PHONE}`}><Phone size={13}/> +91 {PHONE}</a></div></div>
     <header className="site-header"><div className="shell nav-wrap">
-      <a className="logo" href="#top" onClick={closeMenu}><span className="logo-symbol">M<span>V</span></span><span className="logo-copy">MV PACKERS<small>AND MOVERS</small></span></a>
+<a className="logo" href="#top" onClick={closeMenu}><img src="/MV%20Packers%20and%20Movers%20Logo.png" alt="MV Packers and Movers" style={{ height: '60px', width: 'auto', objectFit: 'contain' }}/></a>      
       <button className="menu-toggle" onClick={() => setMenu(!menu)} aria-label="Toggle menu">{menu ? <X/> : <Menu/>}</button>
       <nav className={menu ? 'nav-links opened' : 'nav-links'}>
         <a href="#services" onClick={closeMenu}>What we move</a><a href="#journey" onClick={closeMenu}>Our process</a><a href="#destinations" onClick={closeMenu}>Destinations</a><a href="#about" onClick={closeMenu}>About</a><a className="nav-cta" href="#contact" onClick={closeMenu}>Get a quote <MoveUpRight size={15}/></a>
@@ -102,7 +102,8 @@ export default function App() {
       </div></section>
     </main>
 
-    <footer className="site-footer"><div className="shell footer-main"><div className="footer-brand"><a className="logo" href="#top"><span className="logo-symbol">M<span>V</span></span><span className="logo-copy">MV PACKERS<small>AND MOVERS</small></span></a><p>Moving support from Rock Town, L.B. Nagar, Hyderabad. Let’s plan the next mile together.</p></div><div className="footer-col"><span>EXPLORE</span><a href="#services">Services</a><a href="#journey">Our process</a><a href="#destinations">Destinations</a><a href="#about">About MV</a></div><div className="footer-col"><span>GET IN TOUCH</span><a href={`tel:${PHONE}`}>+91 {PHONE}</a><a href={waLink} target="_blank" rel="noreferrer">WhatsApp</a><a href={MAP} target="_blank" rel="noreferrer">Google Maps</a></div><a className="footer-up" href="#top">BACK TO TOP <ArrowUpRight/></a></div><div className="shell footer-bottom"><span>© {new Date().getFullYear()} MV Packers and Movers. All rights reserved.</span><span>MADE FOR THE NEXT MILE <i>✳</i></span></div></footer>
+    <footer className="site-footer"><div className="shell footer-main"><div className="footer-brand">
+     <a className="logo" href="#top"><img src="/MV%20Packers%20and%20Movers%20Logo.png" alt="MV Packers and Movers" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} /></a><p>Moving support from Rock Town, L.B. Nagar, Hyderabad. Let’s plan the next mile together.</p></div><div className="footer-col"><span>EXPLORE</span><a href="#services">Services</a><a href="#journey">Our process</a><a href="#destinations">Destinations</a><a href="#about">About MV</a></div><div className="footer-col"><span>GET IN TOUCH</span><a href={`tel:${PHONE}`}>+91 {PHONE}</a><a href={waLink} target="_blank" rel="noreferrer">WhatsApp</a><a href={MAP} target="_blank" rel="noreferrer">Google Maps</a></div><a className="footer-up" href="#top">BACK TO TOP <ArrowUpRight/></a></div><div className="shell footer-bottom"><span>© {new Date().getFullYear()} MV Packers and Movers. All rights reserved.</span><span>MADE FOR THE NEXT MILE <i>✳</i></span></div></footer>
     <div className="floating-actions"><a href={waLink} target="_blank" rel="noreferrer" aria-label="WhatsApp"><MessageCircle/></a><a href={`tel:${PHONE}`} aria-label="Call"><Phone/></a></div>
   </>;
 }
