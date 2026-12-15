@@ -12,7 +12,7 @@ const MAP = 'https://www.google.com/maps/search/?api=1&query=' + encodeURICompon
 const waLink = `https://wa.me/${WA}?text=${encodeURIComponent('Hello MV Packers and Movers, I would like to enquire about a move.')}`;
 
 const slides = [
-  { tag: 'MOVING STARTS WITH A BETTER PLAN', title: <>A NEW PLACE.<br/><i>A FRESH START.</i></>, copy: 'From your first packed carton to the final delivery, let’s make the move feel simpler.', image: 'https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&fit=crop&w=1800&q=85', cta: 'Plan your move' },
+  { tag: 'MOVING STARTS WITH A BETTER PLAN', title: <>A NEW PLACE.<br/><i>A FRESH START.</i></>, copy: 'From your first packed carton to the final delivery, let’s make the move feel simpler.', image: '/hero-moving.jpeg', cta: 'Plan your move' },
   { tag: 'HYDERABAD TO DESTINATIONS ACROSS INDIA', title: <>GO FURTHER.<br/><i>MOVE EASIER.</i></>, copy: 'Household shifting, packing support and long-distance moving enquiries — all in one place.', image: 'https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1800&q=85', cta: 'Explore routes' },
   { tag: 'TWO-WHEELER RELOCATION', title: <>YOUR BIKE.<br/><i>ITS NEXT ROAD.</i></>, copy: 'Need to move your two-wheeler to another city? Talk to our team about your route.', image: 'https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1800&q=85', cta: 'Ask about bike shifting' }
 ];
