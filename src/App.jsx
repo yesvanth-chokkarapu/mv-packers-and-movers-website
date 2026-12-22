@@ -103,7 +103,15 @@ export default function App() {
     </main>
 
     <footer className="site-footer"><div className="shell footer-main"><div className="footer-brand">
-     <a className="logo" href="#top"><img src="/MV%20Packers%20and%20Movers%20Logo.png" alt="MV Packers and Movers" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} /></a><p>Moving support from Rock Town, L.B. Nagar, Hyderabad. Let’s plan the next mile together.</p></div><div className="footer-col"><span>EXPLORE</span><a href="#services">Services</a><a href="#journey">Our process</a><a href="#destinations">Destinations</a><a href="#about">About MV</a></div><div className="footer-col"><span>GET IN TOUCH</span><a href={`tel:${PHONE}`}>+91 {PHONE}</a><a href={waLink} target="_blank" rel="noreferrer">WhatsApp</a><a href={MAP} target="_blank" rel="noreferrer">Google Maps</a></div><a className="footer-up" href="#top">BACK TO TOP <ArrowUpRight/></a></div><div className="shell footer-bottom"><span>© {new Date().getFullYear()} MV Packers and Movers. All rights reserved.</span><span>MADE FOR THE NEXT MILE <i>✳</i></span></div></footer>
+     <a className="logo" href="#top"><img src="/MV%20Packers%20and%20Movers%20Logo.png" alt="MV Packers and Movers" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} /></a><p>Moving support from Rock Town, L.B. Nagar, Hyderabad. Let’s plan the next mile together.</p></div>
+<div className="footer-col">
+  <span>EXPLORE</span>
+  <a href="#services">Services</a>
+  <a href="#journey">Our process</a>
+  <a href="#destinations">Destinations</a>
+  <a href="#about">About MV</a>
+  <a href="/packers-and-movers-in-lb-nagar/">Packers and Movers in LB Nagar</a>
+</div>      <div className="footer-col"><span>GET IN TOUCH</span><a href={`tel:${PHONE}`}>+91 {PHONE}</a><a href={waLink} target="_blank" rel="noreferrer">WhatsApp</a><a href={MAP} target="_blank" rel="noreferrer">Google Maps</a></div><a className="footer-up" href="#top">BACK TO TOP <ArrowUpRight/></a></div><div className="shell footer-bottom"><span>© {new Date().getFullYear()} MV Packers and Movers. All rights reserved.</span><span>MADE FOR THE NEXT MILE <i>✳</i></span></div></footer>
     <div className="floating-actions"><a href={waLink} target="_blank" rel="noreferrer" aria-label="WhatsApp"><MessageCircle/></a><a href={`tel:${PHONE}`} aria-label="Call"><Phone/></a></div>
   </>;
 }
