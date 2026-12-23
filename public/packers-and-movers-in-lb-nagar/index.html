@@ -1,124 +1,353 @@
-yesvanth-chokkarapu
-mv-packers-and-movers-website
-Repository navigation
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security and quality
-Insights
-Settings
-Files
-Go to file
-t
-T
-node_modules
-public
-packers-and-movers-in-lb-nagar
-index.html
-.gitkeep
-MV Packers and Movers Logo.png
-hero-moving.jpeg
-sitemap.xml
-src
-App.jsx
-main.jsx
-styles.css
-README.md
-index.html
-package-lock.json
-package.json
-mv-packers-and-movers-website/public/packers-and-movers-in-lb-nagar
-/
-index.html
-in
-main
-
-Edit
-
-Preview
-Indent mode
-
-Spaces
-Indent size
-
-2
-Line wrap mode
-
-No wrap
-Editing index.html file contents
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Packers and Movers in LB Nagar, Hyderabad | MV Packers</title>
+<title>Packers and Movers in LB Nagar, Hyderabad | MV Packers</title>
+<meta name="description" content="Looking for packers and movers in LB Nagar, Hyderabad? Contact MV Packers and Movers for house shifting, packing, loading, unloading and bike transportation across India. Call +91 90324 85565.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mvpackersandmovers.com/packers-and-movers-in-lb-nagar/">
 
-  <meta name="description" content="Looking for packers and movers in LB Nagar, Hyderabad? Contact MV Packers and Movers for house shifting, packing, loading, unloading and bike transportation across India. Call +91 90324 85565." />
+<meta property="og:type" content="website">
+<meta property="og:title" content="Packers and Movers in LB Nagar | MV Packers">
+<meta property="og:description" content="House shifting, packing and moving services from LB Nagar, Hyderabad.">
+<meta property="og:url" content="https://mvpackersandmovers.com/packers-and-movers-in-lb-nagar/">
+<meta property="og:image" content="https://mvpackersandmovers.com/hero-moving.jpeg">
 
-  <meta name="robots" content="index, follow" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="canonical" href="https://mvpackersandmovers.com/packers-and-movers-in-lb-nagar/" />
+<style>
+:root {
+  --ink:#101114;
+  --paper:#f0efeb;
+  --accent:#d9f36a;
+  --muted:#999a9e;
+  --display:'Manrope',sans-serif;
+  --body:'DM Sans',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:#f4f3ef;font-family:var(--body)}
+a{text-decoration:none;color:inherit}
+.shell{width:min(1200px,calc(100% - 48px));margin:auto}
 
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Packers and Movers in LB Nagar | MV Packers" />
-  <meta property="og:description" content="House shifting, packing and moving services from LB Nagar, Hyderabad. Contact MV Packers and Movers." />
-  <meta property="og:url" content="https://mvpackersandmovers.com/packers-and-movers-in-lb-nagar/" />
-  <meta property="og:image" content="https://mvpackersandmovers.com/hero-moving.jpeg" />
+/* TOP BAR */
+.topbar{background:var(--accent);color:#151611;padding:11px 0;font-size:10px;font-weight:800;letter-spacing:.1em}
+.top-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 
-  <style>
-    * { box-sizing: border-box; }
+/* HEADER */
+header{background:#101114;border-bottom:1px solid #ffffff20}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between}
+.logo img{width:auto;height:60px;object-fit:contain}
+.nav-links{display:flex;align-items:center;gap:30px;font-size:11px;color:#c4c4c7}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{background:var(--accent);color:#151611;padding:14px 18px;font-weight:800}
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: #20242c;
-      line-height: 1.7;
-      background: #f7f8fa;
-    }
+/* HERO */
+.hero{min-height:620px;display:flex;align-items:center;position:relative;overflow:hidden;background:#202126}
+.hero:before{content:"";position:absolute;inset:0;background:url('/hero-moving.jpeg') center/cover;opacity:.58}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a0b0df2 0%,#0a0b0da8 52%,#0a0b0d20 100%),linear-gradient(0deg,#10111490,transparent 55%)}
+.hero-content{position:relative;z-index:1;padding:90px 0}
+.kicker,.eyebrow{font-size:10px;letter-spacing:.17em;font-weight:800;color:var(--accent)}
+.hero h1{font:800 clamp(48px,7vw,88px)/1.02 var(--display);letter-spacing:-.07em;max-width:850px;margin:28px 0}
+.hero h1 span{color:var(--accent)}
+.hero p{font-size:14px;line-height:1.9;color:#d0d0d0;max-width:490px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 21px;font-size:11px;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-primary{background:var(--accent);color:#151611}
+.btn-outline{border:1px solid #ffffff80;color:white}
+.hero-note{margin-top:70px;font-size:9px;letter-spacing:.17em;color:#c5c5c5}
 
-    header {
-      background: #101114;
-      color: white;
-      padding: 18px 7%;
-Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+/* INTRO */
+.intro{background:var(--paper);color:#17191a;padding:100px 0}
+.intro-grid{display:grid;grid-template-columns:.65fr 1.6fr;gap:60px}
+.intro h2,.section-heading{font:800 clamp(38px,5vw,65px)/1.08 var(--display);letter-spacing:-.065em;margin:20px 0}
+.intro h2 span,.section-heading span{color:#7c8952}
+.intro p{color:#696b69;font-size:13px;line-height:1.95;max-width:700px}
+
+/* SERVICES */
+.services{padding:105px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}
+.section-head p{font-size:12px;color:#999;line-height:1.8;max-width:330px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.card{background:#1b1d20;border:1px solid #ffffff1b;transition:.25s;overflow:hidden}
+.card:hover{border-color:var(--accent);transform:translateY(-5px)}
+.card-top{height:160px;background:linear-gradient(135deg,#33372a,#17191b);display:grid;place-items:center;color:var(--accent);font-size:46px}
+.card-content{padding:24px 20px 28px}
+.card small{font-size:9px;color:var(--accent);letter-spacing:.15em}
+.card h3{font:800 18px var(--display);margin:13px 0}
+.card p{font-size:11px;color:#a6a7aa;line-height:1.8}
+
+/* DESTINATIONS */
+.destinations{background:var(--accent);color:#151611;padding:100px 0}
+.dest-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.destinations .eyebrow{color:#58613a}
+.destinations h2{font:800 clamp(43px,6vw,75px)/1.03 var(--display);letter-spacing:-.07em;margin:22px 0}
+.destinations h2 span{color:#65713e}
+.destinations p{font-size:13px;line-height:1.9;color:#535744;max-width:410px}
+.city-board{background:#17191a;color:white;padding:30px}
+.city-board>span{font-size:9px;letter-spacing:.15em;color:var(--accent)}
+.city-list{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin-top:20px}
+.city-list div{padding:16px 0;border-bottom:1px solid #ffffff25;font:700 13px var(--display)}
+.city-list b{color:var(--accent);font-size:10px;margin-right:10px}
+
+/* WHY US */
+.why{padding:100px 0;background:var(--paper);color:#17191a}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:45px}
+.why-card{border-top:2px solid #9aa66d;padding:23px 10px 20px 0}
+.why-card strong{font:800 25px var(--display);color:#77834e}
+.why-card h3{font:800 17px var(--display)}
+.why-card p{font-size:11px;color:#71736c;line-height:1.8}
+
+/* CONTACT */
+.contact{padding:105px 0;background:#101114}
+.contact-box{background:#1b1d20;border:1px solid #ffffff25;padding:55px;display:flex;align-items:center;justify-content:space-between;gap:35px}
+.contact h2{font:800 clamp(38px,5vw,62px)/1.05 var(--display);letter-spacing:-.065em;margin:18px 0}
+.contact h2 span{color:var(--accent)}
+.contact p{font-size:12px;color:#a5a6aa;line-height:1.8;max-width:470px}
+.contact-actions{display:flex;flex-direction:column;gap:12px;min-width:190px}
+
+/* FOOTER */
+footer{background:#101114;border-top:1px solid #ffffff20;padding:30px 0;color:#999;font-size:10px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer a{color:var(--accent)}
+
+/* FLOATING CONTACT */
+.float{position:fixed;right:20px;bottom:20px;z-index:10;display:grid;gap:9px}
+.float a{width:48px;height:48px;display:grid;place-items:center;background:var(--accent);color:#151611;font-size:20px;box-shadow:0 8px 25px #0006}
+.float a:first-child{background:#20b66b;color:white}
+
+/* MOBILE */
+@media(max-width:750px){
+ .shell{width:calc(100% - 36px)}
+ .nav{height:70px}
+ .logo img{height:50px}
+ .nav-links{gap:12px;font-size:9px}
+ .nav-links a:not(.nav-cta){display:none}
+ .nav-cta{padding:12px}
+ .hero{min-height:600px}
+ .hero-content{padding:75px 0}
+ .hero h1{font-size:clamp(45px,11vw,68px)}
+ .hero p{font-size:12px}
+ .intro,.services,.destinations,.why,.contact{padding:75px 0}
+ .intro-grid,.dest-grid{grid-template-columns:1fr;gap:25px}
+ .section-head{display:block}
+ .section-head p{margin-top:18px}
+ .cards{grid-template-columns:1fr 1fr;gap:10px}
+ .card-top{height:120px}
+ .card-content{padding:18px 13px}
+ .card h3{font-size:15px}
+ .why-grid{grid-template-columns:1fr;gap:10px}
+ .contact-box{padding:30px 22px;display:block}
+ .contact-actions{margin-top:25px}
+ .city-board{padding:22px 17px}
+ .city-list{gap:0 10px}
+ .city-list div{font-size:11px}
+}
+@media(max-width:380px){
+ .cards{grid-template-columns:1fr}
+ .topbar{font-size:8px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+ <div class="shell top-inner">
+  <span>✳ BASED IN LB NAGAR, HYDERABAD</span>
+  <a href="tel:+919032485565">CALL +91 90324 85565</a>
+ </div>
+</div>
+
+<header>
+ <div class="shell nav">
+  <a class="logo" href="/">
+   <img src="/MV%20Packers%20and%20Movers%20Logo.png" alt="MV Packers and Movers">
+  </a>
+  <nav class="nav-links">
+   <a href="/#services">Services</a>
+   <a href="/#journey">Our process</a>
+   <a href="/#about">About</a>
+   <a class="nav-cta" href="#contact">Get a quote ↗</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+
+<section class="hero">
+ <div class="shell hero-content">
+  <div class="kicker">MOVING SERVICES / LB NAGAR / HYDERABAD</div>
+  <h1>PACK SMARTER.<br><span>MOVE BETTER.</span></h1>
+  <p>
+   Looking for packers and movers in LB Nagar, Hyderabad?
+   MV Packers and Movers helps you discuss house shifting,
+   packing, loading, unloading and bike transportation
+   for local and long-distance moves.
+  </p>
+  <div class="actions">
+   <a class="btn btn-primary" href="tel:+919032485565">CALL NOW ↗</a>
+   <a class="btn btn-outline" target="_blank" rel="noopener" href="https://wa.me/919032485565?text=Hello%20MV%20Packers%2C%20I%20need%20moving%20services%20in%20LB%20Nagar.">WHATSAPP US ↗</a>
+  </div>
+  <div class="hero-note">YOUR MOVE. YOUR NEXT CHAPTER. &nbsp; / &nbsp; MV PACKERS AND MOVERS</div>
+ </div>
+</section>
+
+<section class="intro">
+ <div class="shell intro-grid">
+  <div class="eyebrow">01 / LOCAL MOVING SUPPORT</div>
+  <div>
+   <h2>Starting from<br><span>LB Nagar.</span></h2>
+   <p>
+    Planning to move from LB Nagar to another part of Hyderabad
+    or another city? Our team can discuss your household items,
+    packing needs, pickup location and destination to help plan
+    your move.
+   </p>
+   <p>
+    Whether you need help with furniture, appliances, everyday
+    belongings or a two-wheeler, contact us to discuss the
+    services and route availability.
+   </p>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="shell">
+  <div class="section-head">
+   <div>
+    <div class="eyebrow">02 / WHAT WE DO</div>
+    <h2 class="section-heading">Moving support<br><span>that fits your needs.</span></h2>
+   </div>
+   <p>Explore the moving services you can enquire about from LB Nagar, Hyderabad.</p>
+  </div>
+
+  <div class="cards">
+   <article class="card">
+    <div class="card-top">⌂</div>
+    <div class="card-content">
+     <small>SERVICE / 01</small>
+     <h3>House Shifting</h3>
+     <p>Discuss relocation of household belongings, furniture and appliances.</p>
+    </div>
+   </article>
+   <article class="card">
+    <div class="card-top">▧</div>
+    <div class="card-content">
+     <small>SERVICE / 02</small>
+     <h3>Packing Support</h3>
+     <p>Ask about packing arrangements for cartons, furniture and household items.</p>
+    </div>
+   </article>
+   <article class="card">
+    <div class="card-top">▣</div>
+    <div class="card-content">
+     <small>SERVICE / 03</small>
+     <h3>Loading & Unloading</h3>
+     <p>Discuss loading and unloading requirements at pickup and destination.</p>
+    </div>
+   </article>
+   <article class="card">
+    <div class="card-top">🏍</div>
+    <div class="card-content">
+     <small>SERVICE / 04</small>
+     <h3>Bike Transportation</h3>
+     <p>Enquire about two-wheeler transportation and destination availability.</p>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="destinations">
+ <div class="shell dest-grid">
+  <div>
+   <div class="eyebrow">03 / WHERE TO NEXT?</div>
+   <h2>LB Nagar is<br>the start.<br><span>Go further.</span></h2>
+   <p>
+    Moving from Hyderabad to another city?
+    Contact our team to discuss your destination,
+    route availability, schedule and pricing.
+   </p>
+  </div>
+  <div class="city-board">
+   <span>DESTINATIONS TO ENQUIRE ABOUT</span>
+   <div class="city-list">
+    <div><b>01</b> Vijayawada</div>
+    <div><b>02</b> Rajahmundry</div>
+    <div><b>03</b> Visakhapatnam</div>
+    <div><b>04</b> Chennai</div>
+    <div><b>05</b> Coimbatore</div>
+    <div><b>06</b> Mumbai</div>
+    <div><b>07</b> Pune</div>
+    <div><b>08</b> Kerala</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="why">
+ <div class="shell">
+  <div class="eyebrow">04 / WHY CONTACT MV?</div>
+  <h2 class="section-heading">A local starting point.<br><span>Moving enquiries made simple.</span></h2>
+  <div class="why-grid">
+   <article class="why-card">
+    <strong>01</strong>
+    <h3>Based in LB Nagar</h3>
+    <p>Our business is based in Rock Town, L.B. Nagar, Hyderabad.</p>
+   </article>
+   <article class="why-card">
+    <strong>02</strong>
+    <h3>Multiple services</h3>
+    <p>Discuss house shifting, packing, loading, unloading and bike transportation.</p>
+   </article>
+   <article class="why-card">
+    <strong>03</strong>
+    <h3>Route enquiries</h3>
+    <p>Ask about moving from Hyderabad to destinations across India.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="shell contact-box">
+  <div>
+   <div class="eyebrow">05 / LET'S PLAN YOUR MOVE</div>
+   <h2>Ready for a<br><span>fresh start?</span></h2>
+   <p>
+    Tell us your pickup location, destination and moving
+    requirements. Contact MV Packers and Movers to discuss
+    the next steps.
+   </p>
+   <p>Rock Town, L.B. Nagar, Hyderabad, Telangana.</p>
+  </div>
+  <div class="contact-actions">
+   <a class="btn btn-primary" href="tel:+919032485565">☎ CALL +91 90324 85565</a>
+   <a class="btn btn-outline" target="_blank" rel="noopener" href="https://wa.me/919032485565">WHATSAPP ENQUIRY ↗</a>
+   <a class="btn btn-outline" href="/">VISIT MAIN WEBSITE ↗</a>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="shell footer-inner">
+  <span>© 2026 MV Packers and Movers. All rights reserved.</span>
+  <a href="/">MV PACKERS AND MOVERS — HOMEPAGE ↗</a>
+ </div>
+</footer>
+
+<div class="float">
+ <a href="https://wa.me/919032485565" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+ <a href="tel:+919032485565" aria-label="Call">☎</a>
+</div>
+
+</body>
+</html>
